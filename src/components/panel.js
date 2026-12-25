@@ -2,15 +2,16 @@
 import indice from '../content/indice.json';
 import { boton } from './iconos.js';
 import { buscar } from '../reader/buscar.js';
+import { catalogo } from '../reader/fotos.js';
 import { estado, guardar } from '../reader/estado.js';
 import { etiqueta, titulo, nombre, posicion, hoja, TOTAL, ANCHO, altoHoja } from '../reader/paginas.js';
 
 const e = (tag, clase, texto) => { const x = document.createElement(tag); if (clase) x.className = clase; if (texto != null) x.textContent = texto; return x; };
 
 export class Panel {
-  constructor(caja, { ir, actual, alBuscar, alMarcar, alCambiar }) {
-    Object.assign(this, { caja, ir, actual, alBuscar, alMarcar, alCambiar, cual: null, frase: '' });
-    addEventListener('keydown', k => { if (k.key === 'Escape' && this.cual) this.cerrar(); });
+  constructor(caja, { ir, actual, alBuscar, alMarcar, alCambiar, verArchivo }) {
+    Object.assign(this, { caja, ir, actual, alBuscar, alMarcar, alCambiar, verArchivo, cual: null, frase: '' });
+    addEventListener('keydown', k => { if (k.key === 'Escape' && this.cual && !k.defaultPrevented) this.cerrar(); });
   }
   alternar(cual, origen) { if (this.cual === cual) this.cerrar(); else this.abrir(cual, origen); }
   abrir(cual, origen) {
@@ -23,7 +24,10 @@ export class Panel {
       const b = e('button', '', x); b.type = 'button'; b.setAttribute('aria-pressed', k === cual);
       b.addEventListener('click', () => this.abrir(k)); pest.append(b);
     }
-    this.caja.replaceChildren(cab, pest, cont);
+    // Las fotografías tienen su propio lugar, distinto de las miniaturas de páginas.
+    const fotos = boton('fotos', 'Archivo fotográfico', () => { if (innerWidth < 820) this.cerrar(); this.verArchivo(); }, 'a-fotos');
+    fotos.append(e('small', '', `${catalogo.length} fotografías`));
+    this.caja.replaceChildren(cab, pest, fotos, cont);
     this.caja.setAttribute('aria-label', t);
     this.caja.hidden = false;
     this[cual](cont);

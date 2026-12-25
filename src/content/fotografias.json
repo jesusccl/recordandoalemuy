@@ -1,0 +1,537 @@
+[
+  {
+    "id": "animita-manuel-mansilla",
+    "paginas": [
+      18
+    ],
+    "pie": null,
+    "capitulo": "Animita de don Manuel Mansilla",
+    "titulo": "Animita de don Manuel Mansilla",
+    "localidad": "San Agustín",
+    "categorias": [
+      "Iglesias y patrimonio"
+    ],
+    "personas": [
+      "Manuel Mansilla"
+    ],
+    "anio": null,
+    "descripcion": null,
+    "porIdentificar": null,
+    "imagen": "./images/p18-animita-manuel-mansilla.webp",
+    "ampliada": "./images/ampliadas/p18-animita-manuel-mansilla.webp",
+    "miniatura": "./images/miniaturas/p18-animita-manuel-mansilla.webp",
+    "ancho": 1239,
+    "alto": 1655
+  },
+  {
+    "id": "sede-detif",
+    "paginas": [
+      19
+    ],
+    "pie": "Sede Detif",
+    "capitulo": "Animita de don Manuel Mansilla",
+    "titulo": "Sede Detif",
+    "localidad": "Detif",
+    "categorias": [
+      "Instituciones"
+    ],
+    "personas": [],
+    "anio": null,
+    "descripcion": null,
+    "porIdentificar": null,
+    "imagen": "./images/p19-sede-detif.webp",
+    "ampliada": "./images/ampliadas/p19-sede-detif.webp",
+    "miniatura": "./images/miniaturas/p19-sede-detif.webp",
+    "ancho": 2103,
+    "alto": 1069
+  },
+  {
+    "id": "consultorio-puqueldon",
+    "paginas": [
+      27
+    ],
+    "pie": "Consultorio de Puqueldón",
+    "capitulo": "Alcalde Designado",
+    "titulo": "Consultorio de Puqueldón",
+    "localidad": "Puqueldón",
+    "categorias": [
+      "Instituciones"
+    ],
+    "personas": [],
+    "anio": null,
+    "descripcion": null,
+    "porIdentificar": null,
+    "imagen": "./images/p27-consultorio-puqueldon.webp",
+    "ampliada": "./images/ampliadas/p27-consultorio-puqueldon.webp",
+    "miniatura": "./images/miniaturas/p27-consultorio-puqueldon.webp",
+    "ancho": 2036,
+    "alto": 1375
+  },
+  {
+    "id": "internado-escuela-puqueldon",
+    "paginas": [
+      28
+    ],
+    "pie": "Internado Escuela de Puqueldón",
+    "capitulo": "La Educación y la Cultura en la comuna de Puqueldón",
+    "titulo": "Internado Escuela de Puqueldón",
+    "localidad": "Puqueldón",
+    "categorias": [
+      "Educación y escuelas"
+    ],
+    "personas": [],
+    "anio": null,
+    "descripcion": null,
+    "porIdentificar": null,
+    "imagen": "./images/p28-internado-escuela-puqueldon.webp",
+    "ampliada": "./images/ampliadas/p28-internado-escuela-puqueldon.webp",
+    "miniatura": "./images/miniaturas/p28-internado-escuela-puqueldon.webp",
+    "ancho": 1917,
+    "alto": 1312
+  },
+  {
+    "id": "antigua-escuela-ichuac",
+    "paginas": [
+      30
+    ],
+    "pie": "Antigua Escuela de Ichuac",
+    "capitulo": "La Educación y la Cultura en la comuna de Puqueldón",
+    "titulo": "Antigua Escuela de Ichuac",
+    "localidad": "Ichuac",
+    "categorias": [
+      "Educación y escuelas"
+    ],
+    "personas": [],
+    "anio": null,
+    "descripcion": null,
+    "porIdentificar": null,
+    "imagen": "./images/p30-antigua-escuela-ichuac.webp",
+    "ampliada": "./images/ampliadas/p30-antigua-escuela-ichuac.webp",
+    "miniatura": "./images/miniaturas/p30-antigua-escuela-ichuac.webp",
+    "ancho": 2340,
+    "alto": 1583
+  },
+  {
+    "id": "nueva-escuela-ichuac",
+    "paginas": [
+      30
+    ],
+    "pie": "Nueva Escuela de Ichuac",
+    "capitulo": "La Educación y la Cultura en la comuna de Puqueldón",
+    "titulo": "Nueva Escuela de Ichuac",
+    "localidad": "Ichuac",
+    "categorias": [
+      "Educación y escuelas"
+    ],
+    "personas": [],
+    "anio": null,
+    "descripcion": null,
+    "porIdentificar": null,
+    "imagen": "./images/p30-nueva-escuela-ichuac.webp",
+    "ampliada": "./images/ampliadas/p30-nueva-escuela-ichuac.webp",
+    "miniatura": "./images/miniaturas/p30-nueva-escuela-ichuac.webp",
+    "ancho": 2268,
+    "alto": 1500
+  },
+  {
+    "id": "escuela-puchilco",
+    "paginas": [
+      33
+    ],
+    "pie": "Escuela Puchilco",
+    "capitulo": "El profesorado en la Isla Lemuy",
+    "titulo": "Escuela Puchilco",
+    "localidad": "Puchilco",
+    "categorias": [
+      "Educación y escuelas"
+    ],
+    "personas": [],
+    "anio": null,
+    "descripcion": null,
+    "porIdentificar": null,
+    "imagen": "./images/p33-escuela-puchilco.webp",
+    "ampliada": "./images/ampliadas/p33-escuela-puchilco.webp",
+    "miniatura": "./images/miniaturas/p33-escuela-puchilco.webp",
+    "ancho": 1946,
+    "alto": 1245
+  },
+  {
+    "id": "escuela-chulchuy",
+    "paginas": [
+      35
+    ],
+    "pie": "Escuela de Chulchuy",
+    "capitulo": "Inauguración de la nueva Escuela de Chulchuy",
+    "titulo": "Escuela de Chulchuy",
+    "localidad": "Chulchuy",
+    "categorias": [
+      "Educación y escuelas"
+    ],
+    "personas": [],
+    "anio": null,
+    "descripcion": null,
+    "porIdentificar": "¿Es la escuela nueva, inaugurada en marzo de 1977, o la anterior? El pie dice solo «Escuela de Chulchuy».",
+    "imagen": "./images/p35-escuela-chulchuy.webp",
+    "ampliada": "./images/ampliadas/p35-escuela-chulchuy.webp",
+    "miniatura": "./images/miniaturas/p35-escuela-chulchuy.webp",
+    "ancho": 1848,
+    "alto": 1254
+  },
+  {
+    "id": "estacion-medico-rural-puchilco",
+    "paginas": [
+      37
+    ],
+    "pie": "Estación Médico Rural Puchilco",
+    "capitulo": "Un recuerdo a los Profesionales y Técnicos Paramédicos de Salud en la comuna de Puqueldón",
+    "titulo": "Estación Médico Rural Puchilco",
+    "localidad": "Puchilco",
+    "categorias": [
+      "Instituciones"
+    ],
+    "personas": [],
+    "anio": null,
+    "descripcion": null,
+    "porIdentificar": null,
+    "imagen": "./images/p37-estacion-medico-rural-puchilco.webp",
+    "ampliada": "./images/ampliadas/p37-estacion-medico-rural-puchilco.webp",
+    "miniatura": "./images/miniaturas/p37-estacion-medico-rural-puchilco.webp",
+    "ancho": 1947,
+    "alto": 1133
+  },
+  {
+    "id": "posta-ichuac",
+    "paginas": [
+      38
+    ],
+    "pie": "Posta Ichuac",
+    "capitulo": "Un recuerdo a los Profesionales y Técnicos Paramédicos de Salud en la comuna de Puqueldón",
+    "titulo": "Posta Ichuac",
+    "localidad": "Ichuac",
+    "categorias": [
+      "Instituciones"
+    ],
+    "personas": [],
+    "anio": null,
+    "descripcion": null,
+    "porIdentificar": null,
+    "imagen": "./images/p38-posta-ichuac.webp",
+    "ampliada": "./images/ampliadas/p38-posta-ichuac.webp",
+    "miniatura": "./images/miniaturas/p38-posta-ichuac.webp",
+    "ancho": 2045,
+    "alto": 1364
+  },
+  {
+    "id": "posta-detif",
+    "paginas": [
+      39
+    ],
+    "pie": "Posta Detif",
+    "capitulo": "Un recuerdo a los Profesionales y Técnicos Paramédicos de Salud en la comuna de Puqueldón",
+    "titulo": "Posta Detif",
+    "localidad": "Detif",
+    "categorias": [
+      "Instituciones"
+    ],
+    "personas": [],
+    "anio": null,
+    "descripcion": null,
+    "porIdentificar": null,
+    "imagen": "./images/p39-posta-detif.webp",
+    "ampliada": "./images/ampliadas/p39-posta-detif.webp",
+    "miniatura": "./images/miniaturas/p39-posta-detif.webp",
+    "ancho": 2114,
+    "alto": 1098
+  },
+  {
+    "id": "biblioteca-publica",
+    "paginas": [
+      41
+    ],
+    "pie": null,
+    "capitulo": "Construcción Biblioteca Pública Municipal",
+    "titulo": "Construcción Biblioteca Pública Municipal",
+    "localidad": "Puqueldón",
+    "categorias": [
+      "Educación y escuelas"
+    ],
+    "personas": [],
+    "anio": null,
+    "descripcion": null,
+    "porIdentificar": null,
+    "imagen": "./images/p41-biblioteca-publica.webp",
+    "ampliada": "./images/ampliadas/p41-biblioteca-publica.webp",
+    "miniatura": "./images/miniaturas/p41-biblioteca-publica.webp",
+    "ancho": 1969,
+    "alto": 1343
+  },
+  {
+    "id": "transbordador-el-caleuche",
+    "paginas": [
+      44
+    ],
+    "pie": null,
+    "capitulo": "Adquisición del Transbordador “El Caleuche”",
+    "titulo": "Adquisición del Transbordador “El Caleuche”",
+    "localidad": null,
+    "categorias": [
+      "Historia municipal"
+    ],
+    "personas": [],
+    "anio": null,
+    "descripcion": null,
+    "porIdentificar": "La foto no lleva pie. ¿En qué rampa o puerto se tomó, y en qué año?",
+    "imagen": "./images/p44-transbordador-el-caleuche.webp",
+    "ampliada": "./images/ampliadas/p44-transbordador-el-caleuche.webp",
+    "miniatura": "./images/miniaturas/p44-transbordador-el-caleuche.webp",
+    "ancho": 1967,
+    "alto": 1334
+  },
+  {
+    "id": "bautizo-en-el-caleuche",
+    "paginas": [
+      45
+    ],
+    "pie": null,
+    "capitulo": "Nacimiento en el Transbordador “El Caleuche”",
+    "titulo": "Nacimiento en el Transbordador “El Caleuche”",
+    "localidad": null,
+    "categorias": [
+      "Actividades y celebraciones"
+    ],
+    "personas": [],
+    "anio": null,
+    "descripcion": null,
+    "porIdentificar": "La foto no lleva pie. ¿Es el bautizo de 1984 que cuenta la página 46? ¿Quiénes aparecen y dónde fue?",
+    "imagen": "./images/p45-bautizo-en-el-caleuche.webp",
+    "ampliada": "./images/ampliadas/p45-bautizo-en-el-caleuche.webp",
+    "miniatura": "./images/miniaturas/p45-bautizo-en-el-caleuche.webp",
+    "ancho": 1927,
+    "alto": 1300
+  },
+  {
+    "id": "costanera",
+    "paginas": [
+      48
+    ],
+    "pie": null,
+    "capitulo": "Vialidad. Construcción Costaneras de Puqueldón y Liucura",
+    "titulo": "Vialidad. Construcción Costaneras de Puqueldón y Liucura",
+    "localidad": null,
+    "categorias": [
+      "Historia municipal"
+    ],
+    "personas": [],
+    "anio": null,
+    "descripcion": null,
+    "porIdentificar": "La foto no lleva pie. Muestra una defensa de madera: el texto habla de una costanera de hormigón en Puqueldón (1980) y de un muro de postes y tablones en Liucura (1983). ¿Cuál es?",
+    "imagen": "./images/p48-costanera.webp",
+    "ampliada": "./images/ampliadas/p48-costanera.webp",
+    "miniatura": "./images/miniaturas/p48-costanera.webp",
+    "ancho": 1998,
+    "alto": 1224
+  },
+  {
+    "id": "camino-a-detif",
+    "paginas": [
+      49
+    ],
+    "pie": null,
+    "capitulo": "Construcción Camino a Detif",
+    "titulo": "Construcción Camino a Detif",
+    "localidad": "Detif",
+    "categorias": [
+      "Historia municipal"
+    ],
+    "personas": [],
+    "anio": null,
+    "descripcion": null,
+    "porIdentificar": "La foto no lleva pie. ¿Quiénes son las personas que trabajan, y en qué año se tomó?",
+    "imagen": "./images/p49-camino-a-detif.webp",
+    "ampliada": "./images/ampliadas/p49-camino-a-detif.webp",
+    "miniatura": "./images/miniaturas/p49-camino-a-detif.webp",
+    "ancho": 2005,
+    "alto": 1381
+  },
+  {
+    "id": "busto-carlos-ibanez",
+    "paginas": [
+      57
+    ],
+    "pie": null,
+    "capitulo": "Recordando al General don Carlos Ibáñez del Campo",
+    "titulo": "Recordando al General don Carlos Ibáñez del Campo",
+    "localidad": "Puqueldón",
+    "categorias": [
+      "Iglesias y patrimonio"
+    ],
+    "personas": [
+      "Carlos Ibáñez del Campo"
+    ],
+    "anio": null,
+    "descripcion": null,
+    "porIdentificar": null,
+    "imagen": "./images/p57-busto-carlos-ibanez.webp",
+    "ampliada": "./images/ampliadas/p57-busto-carlos-ibanez.webp",
+    "miniatura": "./images/miniaturas/p57-busto-carlos-ibanez.webp",
+    "ancho": 1976,
+    "alto": 1349
+  },
+  {
+    "id": "busto-teniente-merino",
+    "paginas": [
+      58
+    ],
+    "pie": null,
+    "capitulo": "Inauguración busto Teniente Hernán Merino Correa",
+    "titulo": "Inauguración busto Teniente Hernán Merino Correa",
+    "localidad": "Puqueldón",
+    "categorias": [
+      "Iglesias y patrimonio"
+    ],
+    "personas": [
+      "Hernán Merino Correa"
+    ],
+    "anio": null,
+    "descripcion": null,
+    "porIdentificar": null,
+    "imagen": "./images/p58-busto-teniente-merino.webp",
+    "ampliada": "./images/ampliadas/p58-busto-teniente-merino.webp",
+    "miniatura": "./images/miniaturas/p58-busto-teniente-merino.webp",
+    "ancho": 1337,
+    "alto": 1800
+  },
+  {
+    "id": "sede-comunitaria",
+    "paginas": [
+      66
+    ],
+    "pie": null,
+    "capitulo": "Las Sedes Comunitarias en Lemuy",
+    "titulo": "Las Sedes Comunitarias en Lemuy",
+    "localidad": null,
+    "categorias": [
+      "Instituciones",
+      "Actividades y celebraciones"
+    ],
+    "personas": [],
+    "anio": null,
+    "descripcion": null,
+    "porIdentificar": "La foto no lleva pie. El texto cuenta la inauguración de la sede de Puqueldón en 1980, pero también habla de las sedes de las 10 localidades. ¿Es la de Puqueldón? ¿Quiénes aparecen?",
+    "imagen": "./images/p66-sede-comunitaria.webp",
+    "ampliada": "./images/ampliadas/p66-sede-comunitaria.webp",
+    "miniatura": "./images/miniaturas/p66-sede-comunitaria.webp",
+    "ancho": 2007,
+    "alto": 1395
+  },
+  {
+    "id": "edificio-municipal",
+    "paginas": [
+      69
+    ],
+    "pie": null,
+    "capitulo": "El nuevo edificio Municipal",
+    "titulo": "El nuevo edificio Municipal",
+    "localidad": "Puqueldón",
+    "categorias": [
+      "Historia municipal"
+    ],
+    "personas": [],
+    "anio": null,
+    "descripcion": null,
+    "porIdentificar": null,
+    "imagen": "./images/p69-edificio-municipal.webp",
+    "ampliada": "./images/ampliadas/p69-edificio-municipal.webp",
+    "miniatura": "./images/miniaturas/p69-edificio-municipal.webp",
+    "ancho": 2731,
+    "alto": 2031
+  },
+  {
+    "id": "agua-potable-acheuque",
+    "paginas": [
+      71
+    ],
+    "pie": null,
+    "capitulo": "Inauguración agua potable del sector Acheuque",
+    "titulo": "Inauguración agua potable del sector Acheuque",
+    "localidad": "Acheuque",
+    "categorias": [
+      "Actividades y celebraciones"
+    ],
+    "personas": [],
+    "anio": 1986,
+    "descripcion": null,
+    "porIdentificar": "La foto no lleva pie. El texto nombra a varios asistentes, sin decir quién es quién. ¿Quiénes aparecen?",
+    "imagen": "./images/p71-agua-potable-acheuque.webp",
+    "ampliada": "./images/ampliadas/p71-agua-potable-acheuque.webp",
+    "miniatura": "./images/miniaturas/p71-agua-potable-acheuque.webp",
+    "ancho": 2617,
+    "alto": 1949
+  },
+  {
+    "id": "inauguracion-san-agustin",
+    "paginas": [
+      72
+    ],
+    "pie": null,
+    "capitulo": "Inauguración Estación Médico Rural de San Agustín",
+    "titulo": "Inauguración Estación Médico Rural de San Agustín",
+    "localidad": "San Agustín",
+    "categorias": [
+      "Actividades y celebraciones"
+    ],
+    "personas": [],
+    "anio": 1980,
+    "descripcion": null,
+    "porIdentificar": "La foto no lleva pie. ¿Quiénes están adelante, con mantas y ponchos?",
+    "imagen": "./images/p72-inauguracion-san-agustin.webp",
+    "ampliada": "./images/ampliadas/p72-inauguracion-san-agustin.webp",
+    "miniatura": "./images/miniaturas/p72-inauguracion-san-agustin.webp",
+    "ancho": 2019,
+    "alto": 1101
+  },
+  {
+    "id": "almuerzo-san-agustin",
+    "paginas": [
+      72
+    ],
+    "pie": null,
+    "capitulo": "Inauguración Estación Médico Rural de San Agustín",
+    "titulo": "Inauguración Estación Médico Rural de San Agustín",
+    "localidad": "San Agustín",
+    "categorias": [
+      "Actividades y celebraciones"
+    ],
+    "personas": [],
+    "anio": null,
+    "descripcion": null,
+    "porIdentificar": "La foto no lleva pie. Muestra una comida, que el texto no menciona. ¿Es del mismo día de la inauguración de 1980? ¿Quiénes aparecen?",
+    "imagen": "./images/p72-almuerzo-san-agustin.webp",
+    "ampliada": "./images/ampliadas/p72-almuerzo-san-agustin.webp",
+    "miniatura": "./images/miniaturas/p72-almuerzo-san-agustin.webp",
+    "ancho": 2013,
+    "alto": 1162
+  },
+  {
+    "id": "sede-liucura",
+    "paginas": [
+      75
+    ],
+    "pie": "Sede Liucura",
+    "capitulo": "El Sargento don Tomás Altamirano",
+    "titulo": "Sede Liucura",
+    "localidad": "Liucura",
+    "categorias": [
+      "Instituciones"
+    ],
+    "personas": [],
+    "anio": null,
+    "descripcion": null,
+    "porIdentificar": null,
+    "imagen": "./images/p75-sede-liucura.webp",
+    "ampliada": "./images/ampliadas/p75-sede-liucura.webp",
+    "miniatura": "./images/miniaturas/p75-sede-liucura.webp",
+    "ancho": 1865,
+    "alto": 1250
+  }
+]

@@ -166,6 +166,12 @@ export class Hojeador {
 
   /* ---------- ratón y dedos ---------- */
 
+  /** ¿El punto está en el borde que pasa la página? */
+  enBorde(x) {
+    const r = this.caja.getBoundingClientRect(), u = (x - r.left) / r.width, zona = this.doble ? 0.07 : 0.14;
+    return u < zona || u > 1 - zona;
+  }
+
   gestos() {
     const c = this.caja;
     let t = null;
@@ -193,7 +199,7 @@ export class Hojeador {
       const q = lugar(e), b = borde(q);
       if (e.pointerType === 'mouse' && !b) return;
       if (e.pointerType !== 'mouse' && !this.libre) return;
-      t = { ...q, b, cx: e.clientX, cy: e.clientY, hora: e.timeStamp, id: e.pointerId, enlace: e.target.closest('a') };
+      t = { ...q, b, cx: e.clientX, cy: e.clientY, hora: e.timeStamp, id: e.pointerId, enlace: e.target.closest('a, .ampliar') };
       if (e.pointerType === 'mouse') e.preventDefault();
     });
     window.addEventListener('pointermove', e => {

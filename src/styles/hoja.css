@@ -30,7 +30,7 @@
 .fija{width:600px;display:flex;flex-direction:column;position:relative;transform:scale(var(--k,1));transform-origin:0 0;padding:34px 62px 26px;font-size:var(--letra,17px);overflow:hidden}
 .fija.der{padding-left:70px;padding-right:56px}.fija.izq{padding-left:56px;padding-right:70px}
 .fija .cuerpo{flex:1;min-height:0;overflow:hidden;padding-top:20px}.fija .cabeza+.cuerpo{padding-top:18px}
-.fija .cuerpo figure img{width:min(100%,calc(var(--foto,360px)*var(--ar)));aspect-ratio:var(--ar)}
+.fija .foto{width:min(100%,calc(var(--foto,360px)*var(--ar)))}.fija .foto img{width:100%;aspect-ratio:var(--ar)}
 .fija.der .cabeza{align-self:flex-end;padding-left:26px}.fija.izq .cabeza{padding-right:26px}
 .fija .notas{padding:.5em 0 .6em}.fija .folio{padding-top:10px}
 .fija.dos .cuerpo{display:block}

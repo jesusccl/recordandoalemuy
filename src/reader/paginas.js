@@ -1,4 +1,6 @@
 // Las hojas del libro. El original vive en el HTML; aquí se copian y se ajustan a cada tamaño.
+import { vestir } from './fotos.js';
+
 export const originales = [...document.querySelectorAll('#continuo .hoja')];
 export const TOTAL = originales.length;
 export const IMPRESAS = 92;
@@ -57,7 +59,8 @@ export function hoja(i, nueva = false) {
     const h = originales[i].cloneNode(true);
     h.classList.add('fija', i % 2 ? 'izq' : 'der');
     h.style.height = `${alto}px`;
-    h.querySelectorAll('img').forEach(m => { m.loading = 'eager'; m.decoding = 'async'; m.draggable = false; m.style.setProperty('--ar', m.getAttribute('width') / m.getAttribute('height')); });
+    h.querySelectorAll('img').forEach(m => { m.loading = 'eager'; m.decoding = 'async'; m.draggable = false; });
+    vestir(h);
     ajustar(h);
     copias.set(i, h);
   }

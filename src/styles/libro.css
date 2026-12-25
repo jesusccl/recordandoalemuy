@@ -1,4 +1,4 @@
-.mesa{position:fixed;inset:0 0 var(--barra);display:grid;place-items:center;overflow:hidden;background:radial-gradient(90% 80% at 50% 42%,#ffffff66,transparent 70%),var(--fondo)}
+.mesa{position:fixed;inset:var(--cima) 0 var(--barra);display:grid;place-items:center;overflow:hidden;background:radial-gradient(90% 80% at 50% 42%,#ffffff66,transparent 70%),var(--fondo)}
 .oscuro .mesa{background:radial-gradient(90% 80% at 50% 42%,#ffffff0a,transparent 70%),var(--fondo)}
 .mesa.ampliada{overflow:auto;place-items:safe center;padding:26px}
 @media(min-width:820px){.con-panel .mesa{left:360px}}

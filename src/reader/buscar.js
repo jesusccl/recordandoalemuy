@@ -2,7 +2,7 @@
 import { originales } from './paginas.js';
 
 const plano = c => c.normalize('NFD')[0].toLowerCase()[0] || c;
-const llano = t => [...t].map(c => (/\s/.test(c) ? ' ' : plano(c))).join('');
+export const llano = t => [...t].map(c => (/\s/.test(c) ? ' ' : plano(c))).join('');
 
 /** Texto corrido de una hoja y de qué nodo sale cada carácter. */
 function corrido(raiz) {

@@ -1,6 +1,6 @@
-import { createElement, ChevronLeft, ChevronRight, ChevronsLeft, ChevronsRight, List, LayoutGrid, Search, Bookmark, BookmarkCheck, ZoomIn, ZoomOut, Scan, Maximize, Minimize, Moon, Sun, Share2, ScrollText, BookOpen, X, Ellipsis, Trash2 } from 'lucide';
+import { createElement, ChevronLeft, ChevronRight, ChevronsLeft, ChevronsRight, List, LayoutGrid, Search, Bookmark, BookmarkCheck, ZoomIn, ZoomOut, Scan, Maximize, Minimize, Moon, Sun, Share2, ScrollText, BookOpen, X, Ellipsis, Trash2, Images, Expand, RotateCcw, ArrowRight } from 'lucide';
 
-const todos = { anterior: ChevronLeft, siguiente: ChevronRight, primera: ChevronsLeft, ultima: ChevronsRight, indice: List, miniaturas: LayoutGrid, buscar: Search, marcar: Bookmark, marcada: BookmarkCheck, acercar: ZoomIn, alejar: ZoomOut, ajustar: Scan, completa: Maximize, salir: Minimize, oscuro: Moon, claro: Sun, compartir: Share2, continua: ScrollText, libro: BookOpen, cerrar: X, mas: Ellipsis, borrar: Trash2 };
+const todos = { anterior: ChevronLeft, siguiente: ChevronRight, primera: ChevronsLeft, ultima: ChevronsRight, indice: List, miniaturas: LayoutGrid, buscar: Search, marcar: Bookmark, marcada: BookmarkCheck, acercar: ZoomIn, alejar: ZoomOut, ajustar: Scan, completa: Maximize, salir: Minimize, oscuro: Moon, claro: Sun, compartir: Share2, continua: ScrollText, libro: BookOpen, cerrar: X, mas: Ellipsis, borrar: Trash2, fotos: Images, ampliar: Expand, volver: RotateCcw, ir: ArrowRight, letra: ArrowRight };
 
 export function icono(cual) {
   const s = createElement(todos[cual]);
