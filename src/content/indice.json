@@ -1,0 +1,332 @@
+[
+ {
+  "nivel": 2,
+  "titulo": "Presentación",
+  "pagina": 9
+ },
+ {
+  "nivel": 2,
+  "titulo": "Prólogo",
+  "pagina": 11
+ },
+ {
+  "nivel": 2,
+  "titulo": "Recordando a Lemuy",
+  "pagina": 12
+ },
+ {
+  "nivel": 2,
+  "titulo": "Animita de don Manuel Mansilla",
+  "pagina": 18
+ },
+ {
+  "nivel": 2,
+  "titulo": "Ingreso al Cuerpo de Bomberos de Puqueldón",
+  "pagina": 20
+ },
+ {
+  "nivel": 2,
+  "titulo": "La polola de Nils Bergman",
+  "pagina": 22
+ },
+ {
+  "nivel": 2,
+  "titulo": "Fallecimiento de don Félix Bergman Dornfeld",
+  "pagina": 23
+ },
+ {
+  "nivel": 2,
+  "titulo": "La broma de los Bomberos en Puqueldón",
+  "pagina": 24
+ },
+ {
+  "nivel": 2,
+  "titulo": "Alcalde Designado",
+  "pagina": 25
+ },
+ {
+  "nivel": 2,
+  "titulo": "La Educación y la Cultura en la comuna de Puqueldón",
+  "pagina": 28
+ },
+ {
+  "nivel": 2,
+  "titulo": "Vivencia: Llegada del nuevo Subdelegado a Puqueldón",
+  "pagina": 31
+ },
+ {
+  "nivel": 2,
+  "titulo": "El profesorado en la Isla Lemuy",
+  "pagina": 33
+ },
+ {
+  "nivel": 2,
+  "titulo": "Inauguración de la nueva Escuela de Chulchuy",
+  "pagina": 35
+ },
+ {
+  "nivel": 2,
+  "titulo": "Un recuerdo a los Profesionales y Técnicos Paramédicos de Salud en la comuna de Puqueldón",
+  "pagina": 37
+ },
+ {
+  "nivel": 2,
+  "titulo": "El Folclor y la Cultura",
+  "pagina": 40
+ },
+ {
+  "nivel": 2,
+  "titulo": "Construcción Biblioteca Pública Municipal",
+  "pagina": 41
+ },
+ {
+  "nivel": 2,
+  "titulo": "Deporte y Recreación",
+  "pagina": 42
+ },
+ {
+  "nivel": 2,
+  "titulo": "El asado que don Enrique Becker, de Castro, no pudo comer en Puqueldón",
+  "pagina": 43
+ },
+ {
+  "nivel": 2,
+  "titulo": "Adquisición del Transbordador “El Caleuche”",
+  "pagina": 44
+ },
+ {
+  "nivel": 2,
+  "titulo": "Nacimiento en el Transbordador “El Caleuche”",
+  "pagina": 45
+ },
+ {
+  "nivel": 2,
+  "titulo": "Vialidad. La red vial en Lemuy",
+  "pagina": 47
+ },
+ {
+  "nivel": 2,
+  "titulo": "Vialidad. Construcción Costaneras de Puqueldón y Liucura",
+  "pagina": 48
+ },
+ {
+  "nivel": 2,
+  "titulo": "Construcción Camino a Detif",
+  "pagina": 49
+ },
+ {
+  "nivel": 2,
+  "titulo": "Resucitó, resucitó, resucitó",
+  "pagina": 51
+ },
+ {
+  "nivel": 2,
+  "titulo": "Recuerdos de Detif, su gente y sus historias",
+  "pagina": 52
+ },
+ {
+  "nivel": 3,
+  "titulo": "El barco encallado",
+  "pagina": 53
+ },
+ {
+  "nivel": 3,
+  "titulo": "El árbol de tique",
+  "pagina": 53
+ },
+ {
+  "nivel": 3,
+  "titulo": "El Cacique Mayiyo Nauto",
+  "pagina": 53
+ },
+ {
+  "nivel": 2,
+  "titulo": "Electrificación de la comuna",
+  "pagina": 55
+ },
+ {
+  "nivel": 3,
+  "titulo": "El teléfono en Puqueldón",
+  "pagina": 55
+ },
+ {
+  "nivel": 3,
+  "titulo": "CEMA Chile en Puqueldón",
+  "pagina": 56
+ },
+ {
+  "nivel": 2,
+  "titulo": "Recordando al General don Carlos Ibáñez del Campo",
+  "pagina": 57
+ },
+ {
+  "nivel": 2,
+  "titulo": "Inauguración busto Teniente Hernán Merino Correa",
+  "pagina": 58
+ },
+ {
+  "nivel": 2,
+  "titulo": "Organizaciones Sociales",
+  "pagina": 59
+ },
+ {
+  "nivel": 3,
+  "titulo": "CONAPRAN",
+  "pagina": 59
+ },
+ {
+  "nivel": 3,
+  "titulo": "La Secretaría de la Juventud",
+  "pagina": 59
+ },
+ {
+  "nivel": 2,
+  "titulo": "El Caleuche en Lemuy",
+  "pagina": 60
+ },
+ {
+  "nivel": 2,
+  "titulo": "Recordando a los señores Intendentes Regionales y señores Gobernadores Provinciales",
+  "pagina": 61
+ },
+ {
+  "nivel": 2,
+  "titulo": "Reuniones de Alcaldes",
+  "pagina": 63
+ },
+ {
+  "nivel": 2,
+  "titulo": "La generosidad lemuyana. Don Antonio Oyarzo Andrade",
+  "pagina": 65
+ },
+ {
+  "nivel": 2,
+  "titulo": "El aporte de Lemuy ante la desgracia ajena",
+  "pagina": 65
+ },
+ {
+  "nivel": 2,
+  "titulo": "Las Sedes Comunitarias en Lemuy",
+  "pagina": 66
+ },
+ {
+  "nivel": 2,
+  "titulo": "La juventud y los Clubes de Fútbol de la Comuna",
+  "pagina": 67
+ },
+ {
+  "nivel": 2,
+  "titulo": "Incendio del edificio Municipal de Puqueldón",
+  "pagina": 68
+ },
+ {
+  "nivel": 2,
+  "titulo": "El nuevo edificio Municipal",
+  "pagina": 69
+ },
+ {
+  "nivel": 2,
+  "titulo": "Un recuerdo para los funcionarios de Gobierno y Municipales",
+  "pagina": 70
+ },
+ {
+  "nivel": 2,
+  "titulo": "Inauguración agua potable del sector Acheuque",
+  "pagina": 71
+ },
+ {
+  "nivel": 2,
+  "titulo": "Inauguración Estación Médico Rural de San Agustín",
+  "pagina": 72
+ },
+ {
+  "nivel": 2,
+  "titulo": "El Sargento don Tomás Altamirano",
+  "pagina": 74
+ },
+ {
+  "nivel": 2,
+  "titulo": "Habitantes que se destacaron y apoyaron mi gestión como Alcalde",
+  "pagina": 76
+ },
+ {
+  "nivel": 2,
+  "titulo": "Anécdotas y vivencias reales ocurridas en la Isla Lemuy, comuna de Puqueldón, durante los años 1969 a 1988",
+  "pagina": 82
+ },
+ {
+  "nivel": 3,
+  "titulo": "Nacimiento de Puchilco en el barco “Cirujano Videla”",
+  "pagina": 82
+ },
+ {
+  "nivel": 3,
+  "titulo": "Visita del Diputado",
+  "pagina": 82
+ },
+ {
+  "nivel": 3,
+  "titulo": "El viaje de Manolo Silva a Brasil",
+  "pagina": 83
+ },
+ {
+  "nivel": 3,
+  "titulo": "Invitación a cenar",
+  "pagina": 83
+ },
+ {
+  "nivel": 3,
+  "titulo": "Despedida de soltero",
+  "pagina": 84
+ },
+ {
+  "nivel": 3,
+  "titulo": "Algo me puede caer",
+  "pagina": 84
+ },
+ {
+  "nivel": 3,
+  "titulo": "El televisor que don Rolando Alvarado, Jefe de Correos de Puqueldón, le regaló a su mamá",
+  "pagina": 85
+ },
+ {
+  "nivel": 3,
+  "titulo": "La urna sin cadáver",
+  "pagina": 86
+ },
+ {
+  "nivel": 3,
+  "titulo": "El ahijado de Pinochet",
+  "pagina": 87
+ },
+ {
+  "nivel": 3,
+  "titulo": "La Piña Grande",
+  "pagina": 87
+ },
+ {
+  "nivel": 3,
+  "titulo": "El Sereno de la Empresa Salmonera",
+  "pagina": 88
+ },
+ {
+  "nivel": 2,
+  "titulo": "Los Lancheros de la Isla Lemuy",
+  "pagina": 89
+ },
+ {
+  "nivel": 2,
+  "titulo": "El bus de don José De la Torre Mansilla. “Coche Nolo” para sus amigos",
+  "pagina": 90
+ },
+ {
+  "nivel": 2,
+  "titulo": "Datos importantes",
+  "pagina": 91
+ },
+ {
+  "nivel": 2,
+  "titulo": "Epílogo",
+  "pagina": 92
+ }
+]
