@@ -20,7 +20,7 @@
 .notas{font-size:.72em;line-height:1.3}.notas:before{content:"";display:block;width:32%;border-top:1px solid currentColor;margin-bottom:.5em}.notas p{margin:0 0 .3em;padding-left:1.2em;text-indent:-1.2em;text-align:justify}
 .indice ol{list-style:none;margin:0;padding:0}.indice li{padding:0;text-indent:0}.indice a{display:flex;align-items:baseline;gap:.3em;text-decoration:none;padding:.17em 0}.indice a:hover{color:var(--acento-t)}
 .indice i{flex:1;min-width:1.5em;border-bottom:1px dotted currentColor;opacity:.6}.indice b{font-weight:400}.indice .h3{padding-left:1.6em;font-style:italic}.indice .h3 b{font-style:normal}
-.edicion .cuerpo{display:flex;flex-direction:column;justify-content:center;gap:1.6em}.edicion p{text-indent:0!important;text-align:center!important;hyphens:none;text-wrap:balance}
+.final .cuerpo{display:flex;align-items:flex-end;justify-content:center}.cuerpo .referencia{font-size:12.5px;text-indent:0;text-align:center;hyphens:none;opacity:.85}.continuo .referencia{font-size:15px}
 .creditos .cuerpo{display:flex;flex-direction:column;justify-content:flex-end}.creditos p{text-indent:0!important;text-align:left!important;margin:0!important;hyphens:none}.creditos h2{display:none}
 .solapa .cuerpo{max-width:25em;margin-inline:auto}.solapa .cuerpo h2{text-align:left;text-transform:none;font-style:italic}
 .marco{border:3px double currentColor;padding:4px;margin:auto}.marco img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
@@ -34,7 +34,7 @@
 .fija.der .cabeza{align-self:flex-end;padding-left:26px}.fija.izq .cabeza{padding-right:26px}
 .fija .notas{padding:.5em 0 .6em}.fija .folio{padding-top:10px}
 .fija.dos .cuerpo{display:block}
-.fija.edicion .cuerpo{display:flex}.fija.interior .cuerpo{display:flex;align-items:center}.fija .marco{width:82%}
+.fija.interior .cuerpo{display:flex;align-items:center}.fija .marco{width:82%}
 .fija.tapa{padding:0;background:none}.fija.tapa .cuerpo{padding:0;display:flex;align-items:center}.fija.tapa img{display:block;width:100%;height:auto;max-height:100%}
 /* curva del papel hacia el lomo */
 .fija:not(.tapa):after{content:"";position:absolute;inset:0;pointer-events:none}

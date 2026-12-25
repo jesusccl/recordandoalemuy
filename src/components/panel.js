@@ -46,7 +46,7 @@ export class Panel {
   }
   indice(c) {
     const aqui = this.actual(), filas = [
-      [0, 'Portada', ''], [1, 'Presentación del autor', ''], [posicion(1), 'Versión 2026', '1'], [posicion(4), 'Créditos', '4'],
+      [0, 'Portada', ''], [1, 'Presentación del autor', ''], [posicion(4), 'Créditos', '4'],
       ...indice.map(x => [posicion(x.pagina), x.titulo, String(x.pagina), x.nivel === 3 ? 'sub' : '']), [TOTAL - 1, 'Contraportada', '']];
     let act = -1;
     filas.forEach(([i], n) => { if (i <= aqui[aqui.length - 1]) act = n; });

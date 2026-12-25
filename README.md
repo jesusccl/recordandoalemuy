@@ -1,7 +1,6 @@
 # Recordando a Lemuy, a través de su gente
 
 Libro de Héctor Concha Vega (2004) sobre la Isla Lemuy, Chiloé, y su gente.
-Versión 2026 por Héctor Concha Vera y Augusto Concha Agüero.
 
 Sitio: https://recordandoalemuy.cl
 
@@ -42,4 +41,4 @@ El dominio está en `public/CNAME`. Las rutas son relativas, así que también f
 
 Tipografía: STIX Two Text (licencia OFL). Iconos: Lucide (licencia ISC).
 
-El texto y las fotografías pertenecen a la sucesión del autor. Registro de Propiedad Intelectual Nº 137326.
+El texto y las fotografías pertenecen a la sucesión del autor. Registro de Propiedad Intelectual Nº 137326. Edición revisada en 2026 por Héctor Concha Vera y Augusto Concha Agüero.

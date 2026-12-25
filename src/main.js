@@ -140,7 +140,7 @@ function hacerBarra() {
   campo.setAttribute('aria-label', `Ir a la página, de 1 a ${IMPRESAS}`);
   const total = document.createElement('span'); total.textContent = `/ ${IMPRESAS}`;
   const f = document.createElement('form'); f.className = 'numero'; f.append(campo, total);
-  f.addEventListener('submit', e => { e.preventDefault(); const n = parseInt(campo.value, 10); campo.blur(); if (n >= 1 && n <= IMPRESAS) ir(posicion(n)); else { avisar(`Escribe un número del 1 al ${IMPRESAS}`); alCambiar(); } });
+  f.addEventListener('submit', e => { e.preventDefault(); const n = parseInt(campo.value, 10); campo.blur(); if (n >= 1 && n <= IMPRESAS) ir(posicion(Math.max(3, n))); else { avisar(`Escribe un número del 1 al ${IMPRESAS}`); alCambiar(); } });
   campo.addEventListener('focus', () => { campo.value = ''; });
   campo.addEventListener('blur', () => setTimeout(alCambiar));
   const mas = g('grupo extra',

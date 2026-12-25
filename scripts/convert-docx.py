@@ -14,6 +14,7 @@ DOCX = sys.argv[1] if len(sys.argv) > 1 else RAIZ / 'original/libro.docx'
 INICIO = {int(k): v for k, v in json.load(open(RAIZ / 'scripts/paginas.json'))['inicio'].items()}
 FOTOS = json.load(open(RAIZ / 'scripts/fotos.json'))
 ULTIMA = 92
+REFERENCIA = 'Edición revisada en 2026 por Héctor Concha Vera y Augusto Concha Agüero.'
 CABECERA = 'Recordando a Lemuy, a través de su gente'
 sin = lambda t: re.sub(r'\s', '', t)
 
@@ -157,8 +158,6 @@ tam = lambda c: Image.open(RAIZ / f'public/covers/{c}.webp').size
 hoja('tapa', 'portada', 'Portada', im('portada-2004', 'Portada del libro: Recordando a Lemuy, a través de su gente. Héctor Concha Vega', *tam('portada-2004')))
 solapa[0].text = solapa[0].text_content().replace(' (solapa)', ''); [x.drop_tree() for x in list(solapa[0])]
 hoja('solapa', 'solapa', 'Presentación del autor', arma(solapa))
-hoja('edicion', '1', 'Versión 2026', arma([d['version'], d['nota']]))
-hoja('blanca', '2', 'Página en blanco', '')
 hoja('interior', '3', 'Portada interior', f'<h1 class="oculto">{esc(d["titulo"].text_content())}</h1><p class="oculto">{esc(d["autor"].text_content())}</p>'
      + '<div class="marco">' + im('portada-interior', 'Portada interior de 2004, con el retrato del autor', *tam('portada-interior')) + '</div>')
 hoja('creditos', '4', 'Créditos', arma(creditos))
@@ -171,9 +170,10 @@ hoja('blanca', '8', 'Página en blanco', '')
 for num in sorted(paginas):
     hoja('texto' + (' dos' if sum(len(b) for b in paginas[num] if b.tag == 'ul') > 99 else ''), str(num), titulo[num],
          arma(paginas[num]), '\n'.join(salida(x) for x in pie.get(num, [])), num, num >= 12)
-hoja('blanca', 'guarda', 'Página en blanco', '')
+# El crédito y la nota del Word se resumen en una sola línea, frente al epílogo.
+hoja('final', 'guarda', 'Edición de 2026', f'<p class="referencia">{REFERENCIA}</p>')
 hoja('tapa', 'contraportada', 'Contraportada', im('contraportada-2004', 'Contraportada del libro: mapa de la Isla Lemuy', *tam('contraportada-2004')))
-assert len(hojas) == 96
+assert len(hojas) == 94
 
 fin = '\n'.join(hojas)
 (RAIZ / 'src/content/libro.html').write_text(fin, encoding='utf-8')
@@ -187,7 +187,9 @@ def contenido(raiz, quitar):
         for x in raiz.xpath(q): x.drop_tree()
     return raiz
 doc = html.fromstring('<div>' + crudo + '</div>')
-gen = contenido(html.fromstring('<div>' + fin + '</div>'), ['//p[@class="cabeza"]', '//p[@class="folio"]', '//section[contains(@class,"indice")]'])
+for x in list(doc):
+    if x.text_content() in (d['version'].text_content(), d['nota'].text_content()): x.drop_tree()
+gen = contenido(html.fromstring('<div>' + fin + '</div>'), ['//p[@class="cabeza"]', '//p[@class="folio"]', '//section[contains(@class,"indice")]', '//p[@class="referencia"]'])
 def parrafos(r):
     x = {}
     for e in r.iter('p', 'h1', 'h2', 'h3', 'li', 'td', 'th', 'figcaption'):
