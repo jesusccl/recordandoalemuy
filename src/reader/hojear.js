@@ -3,6 +3,8 @@
 import { hoja, preparar, TOTAL, ANCHO, altoHoja } from './paginas.js';
 
 const FRANJAS = 18;
+// En celular la hoja gira más rápido y con menos piezas, para que no se sienta pesada.
+const FRANJAS_MOVIL = 8;
 const crea = (clase, padre) => { const e = document.createElement('div'); e.className = clase; padre?.append(e); return e; };
 const acotar = (v, a, b) => Math.min(b, Math.max(a, v));
 
@@ -88,7 +90,7 @@ export class Hojeador {
     const [ai, ad] = this.lados(a), [bi, bd] = this.lados(b);
     const tapa = this.doble && (a === 0 || b === TOTAL - 1);
     this.poner(this.izq, ai); this.poner(this.der, bd);
-    const n = tapa || hoja(ad)?.classList.contains('tapa') ? 1 : FRANJAS, ancho = this.w / n;
+    const n = tapa || hoja(ad)?.classList.contains('tapa') ? 1 : this.doble ? FRANJAS : FRANJAS_MOVIL, ancho = this.w / n;
     const eje = crea('eje', this.caja), franjas = [];
     eje.setAttribute('aria-hidden', 'true');
     let padre = eje;
@@ -134,11 +136,11 @@ export class Hojeador {
   soltar(completa, rapidez = 1) {
     const g = this.giro; if (!g) return;
     const fin = completa === g.dir > 0 ? 1 : 0, ini = g.p, tramo = Math.abs(fin - ini);
-    const dura = Math.max(180, (g.n === 1 ? 1050 : 880) * Math.sqrt(tramo) * rapidez), t0 = performance.now();
+    const dura = Math.max(150, (this.doble ? (g.n === 1 ? 1050 : 880) : g.n === 1 ? 600 : 440) * Math.sqrt(tramo) * rapidez), t0 = performance.now();
     g.suelta = true;
     const paso = t => {
       if (this.giro !== g) return;
-      const u = acotar((t - t0) / dura, 0, 1), v = ini === 0 || ini === 1 ? (u < 0.5 ? 2 * u * u : 1 - (2 - 2 * u) ** 2 / 2) : 1 - (1 - u) ** 3;
+      const u = acotar((t - t0) / dura, 0, 1), v = this.doble && (ini === 0 || ini === 1) ? (u < 0.5 ? 2 * u * u : 1 - (2 - 2 * u) ** 2 / 2) : 1 - (1 - u) ** (this.doble ? 3 : 2);
       this.dibujar(ini + (fin - ini) * v);
       if (u < 1) requestAnimationFrame(paso); else this.terminar(completa);
     };

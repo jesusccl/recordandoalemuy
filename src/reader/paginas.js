@@ -68,5 +68,5 @@ export function hoja(i, nueva = false) {
 /** Prepara las hojas vecinas y sus fotos cuando el navegador está libre. */
 export function preparar(desde, hasta) {
   const libre = window.requestIdleCallback || (f => setTimeout(f, 60));
-  libre(() => { for (let i = desde; i <= hasta; i++) hoja(i)?.querySelectorAll('img').forEach(m => { new Image().src = m.src; }); });
+  libre(() => { for (let i = desde; i <= hasta; i++) hoja(i)?.querySelectorAll('img').forEach(m => { const f = new Image(); f.src = m.src; f.decode?.().catch(() => {}); }); });
 }
