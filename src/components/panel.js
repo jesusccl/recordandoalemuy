@@ -27,7 +27,8 @@ export class Panel {
     // Las fotografías tienen su propio lugar, distinto de las miniaturas de páginas.
     const fotos = boton('fotos', 'Archivo fotográfico', () => { if (innerWidth < 820) this.cerrar(); this.verArchivo(); }, 'a-fotos');
     fotos.append(e('small', '', `${catalogo.length} fotografías`));
-    this.caja.replaceChildren(cab, pest, fotos, cont);
+    const fijo = e('div', 'fijo'); fijo.append(cab, pest, fotos);
+    this.caja.replaceChildren(fijo, cont);
     this.caja.setAttribute('aria-label', t);
     this.caja.hidden = false;
     this[cual](cont);

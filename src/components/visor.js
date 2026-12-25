@@ -48,7 +48,7 @@ export class Visor {
     this.id = id; this.f = f;
     this.cuenta.textContent = `${n + 1} de ${this.ids.length}`;
     this.titulo.textContent = f.titulo; this.datos.textContent = datosDe(f);
-    this.nota.textContent = f.descripcion || (f.pie ? '' : 'En el libro esta fotografía no lleva pie; se muestra el título del capítulo.');
+    this.nota.textContent = f.descripcion || (f.pie ? '' : 'Título del capítulo: la foto no lleva pie.');
     this.B.anterior.disabled = n <= 0; this.B.siguiente.disabled = n >= this.ids.length - 1;
     const img = this.img = e('img'), cerca = this.origen(id);
     img.alt = cerca?.closest('.foto, .obra')?.querySelector('img')?.alt || f.titulo; img.draggable = false;

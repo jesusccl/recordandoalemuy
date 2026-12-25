@@ -302,7 +302,11 @@ const continuaba = estado.continua, puntoPrevio = estado.lectura; estado.continu
 libro.i = Math.max(0, pedida);
 medir(); listo = true; alCambiar();
 modos.marcar(false);
-if (continuaba) { verContinua(true); if (pedida > 0 && puntoPrevio?.i === pedida) comoda.ir(pedida, puntoPrevio.k, puntoPrevio.f); }
+if (continuaba) {
+  estado.lectura = puntoPrevio?.i === pedida ? puntoPrevio : null;
+  verContinua(true);
+  if (pedida > 0 && enContinua !== pedida) ir(pedida);
+}
 if (fotoPedida) { abrirFoto(fotoPedida.id, null, false); direccion(`#foto=${fotoPedida.id}`); } else if (archivoPedido) { verArchivo(false); direccion('#archivo'); }
 let quitarOferta = () => {};
 if (pedida <= 0 && !archivoPedido) {
